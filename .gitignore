@@ -1,0 +1,28 @@
+# Private
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Saved data from using the app
+data/
+backups/
+results/
+*.db
+*.db-*
+*.sqlite*
+
+# Rebuilt automatically
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
